@@ -13,5 +13,8 @@ A simple personal portfolio website developed using HTML and CSS.
 - HTML
 - CSS
 
+##profile picture
+https://github.com/25cb063-afk/images.git
+
 ## Author
 Prasath
